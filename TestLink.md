@@ -1,1 +1,1 @@
-[[my internal link|Home]]
+[[Back to home|Home]]
