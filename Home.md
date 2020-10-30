@@ -1,3 +1,3 @@
 **Welcome to the news-engine wiki!**
 
-[Test link[TestLink]]
+[[Test link|TestLink]]
